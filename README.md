@@ -1,3 +1,5 @@
+<p align="left"><img src="./mindslice-logo.png" alt="Mindslice" width="90"></p>
+
 # Mindslice
 
 **Give your AI coding agents the context they need, across projects.**
@@ -14,7 +16,8 @@ Mindslice is currently an early, local-first release.
 
 ## Get started
 
-Install on macOS or Linux with Homebrew:
+Once the first formula has been published, install on macOS or Linux with
+Homebrew:
 
 ```sh
 brew install mindsliceai/tap/mindslice
