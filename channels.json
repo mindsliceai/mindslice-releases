@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "channels": {
     "prerelease": {
-      "version": "1.1.6",
-      "releaseUrl": "https://github.com/mindsliceai/mindslice-releases/releases/tag/v1.1.6",
-      "publishedAt": "2026-12-06T10:50:01.465Z"
+      "version": "1.1.7",
+      "releaseUrl": "https://github.com/mindsliceai/mindslice-releases/releases/tag/v1.1.7",
+      "publishedAt": "2026-12-07T10:37:01.050Z"
     }
   }
 }
